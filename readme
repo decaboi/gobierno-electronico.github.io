@@ -1,0 +1,45 @@
+
+# Sitio Web de Alcaldía Bolivariana
+
+Sitio web oficial para Alcaldías Venezolanas, desarrollado con tecnologías libres y adaptado al marco legal venezolano, Plan de la Patria y las 7 Transformaciones.
+
+## Estructura de Carpetas
+
+
+
+## Tecnologías Utilizadas
+
+- HTML5 semántico
+- CSS3 con custom properties (variables)
+- Bootstrap 5 modificado con colores patrios
+- JavaScript vanilla (sin frameworks)
+- Bootstrap Icons
+
+## Características Principales
+
+1. **Diseño responsive** adaptable a todos los dispositivos
+2. **Accesibilidad** cumpliendo con estándares WCAG
+3. **Optimizado** para rendimiento y SEO
+4. **Modular** y fácil de mantener
+5. **Código limpio** y bien documentado
+
+## Marco Legal Implementado
+
+- Constitución de la República Bolivariana de Venezuela
+- Ley Orgánica del Poder Público Municipal (LOPPM)
+- Ley Orgánica de las Comunas
+- Ley de Consejos Comunales
+- Plan de la Patria 2025
+- 7 Transformaciones (7T)
+
+## Instalación y Personalización
+
+1. Clonar o descargar el proyecto
+2. Personalizar los colores en `css/bootstrap-modificado.css`
+3. Actualizar contenidos en los archivos HTML
+4. Reemplazar imágenes en la carpeta `img/`
+5. Actualizar información de contacto y legal
+
+## Licencia
+
+Este proyecto utiliza tecnologías libres y está disponible para su uso y modificación por las Alcaldías Venezolanas.

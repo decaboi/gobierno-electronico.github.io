@@ -1,0 +1,92 @@
+/* Variables de colores de la bandera venezolana */
+:root {
+    --amarillo-patria: #FFCC00;
+    --azul-patria: #00247D;
+    --rojo-patria: #CF142B;
+    --verde-patria: #00A650;
+    --gris-oscuro: #333333;
+    --gris-claro: #F8F9FA;
+}
+
+/* Fondos de colores */
+.bg-amarillo {
+    background-color: var(--amarillo-patria) !important;
+}
+
+.bg-azul {
+    background-color: var(--azul-patria) !important;
+    color: white;
+}
+
+.bg-rojo {
+    background-color: var(--rojo-patria) !important;
+    color: white;
+}
+
+.bg-verde {
+    background-color: var(--verde-patria) !important;
+    color: white;
+}
+
+/* Textos de colores */
+.text-amarillo {
+    color: var(--amarillo-patria) !important;
+}
+
+.text-azul {
+    color: var(--azul-patria) !important;
+}
+
+.text-rojo {
+    color: var(--rojo-patria) !important;
+}
+
+/* Botones personalizados */
+.btn-patria {
+    background-color: var(--azul-patria);
+    color: white;
+    border: none;
+}
+
+.btn-patria:hover {
+    background-color: var(--amarillo-patria);
+    color: var(--azul-patria);
+}
+
+.btn-outline-patria {
+    border-color: var(--azul-patria);
+    color: var(--azul-patria);
+}
+
+.btn-outline-patria:hover {
+    background-color: var(--azul-patria);
+    color: white;
+}
+
+/* Navbar personalizado */
+.navbar-patria {
+    background: linear-gradient(90deg, var(--amarillo-patria) 33%, var(--azul-patria) 33%, var(--azul-patria) 66%, var(--rojo-patria) 66%);
+}
+
+.navbar-patria .navbar-nav .nav-link {
+    color: white;
+}
+
+.navbar-patria .navbar-nav .nav-link:hover {
+    color: var(--amarillo-patria);
+}
+
+/* Footer personalizado */
+.footer {
+    background-color: var(--gris-oscuro);
+    color: white;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--amarillo-patria);
+}

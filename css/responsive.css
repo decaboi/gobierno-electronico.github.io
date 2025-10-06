@@ -1,0 +1,79 @@
+/* Dispositivos pequeños (teléfonos, 576px y menos) */
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-content .lead {
+        font-size: 1rem;
+    }
+    
+    .card-servicio {
+        margin-bottom: 20px;
+    }
+    
+    .navbar-brand img {
+        max-height: 50px;
+    }
+    
+    .footer .col-md-4 {
+        margin-bottom: 30px;
+    }
+}
+
+/* Dispositivos medianos (tablets, 768px y menos) */
+@media (max-width: 768px) {
+    .navbar-patria .navbar-nav {
+        text-align: center;
+    }
+    
+    .hero-content {
+        text-align: center;
+    }
+    
+    .card-servicio {
+        margin-bottom: 20px;
+    }
+}
+
+/* Dispositivos grandes (desktops, 992px y menos) */
+@media (max-width: 992px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Dispositivos extra grandes (large desktops, 1200px y menos) */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 95%;
+    }
+}
+
+/* Orientación landscape en móviles */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        padding: 40px 0;
+    }
+}
+
+/* Impresión */
+@media print {
+    .navbar, .footer, .btn, .hero-section {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+    
+    .container {
+        width: 100%;
+        max-width: 100%;
+    }
+}
